@@ -206,3 +206,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local AI agent tooling & session continuity logs
+CONTINUITY.md
+.agent/
+.agents/
+.claude/
+.codex/
+.impeccable/
+.DS_Store
